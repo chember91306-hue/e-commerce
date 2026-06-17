@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <title>WarungKita · E-Commerce Modern</title>
+    <!-- Font Awesome CDN untuk ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <!-- CSS terpisah -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo"><i class="fas fa-store-alt"></i> WarungKita</div>
+        <div class="nav-cart" id="cartIcon">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-badge" id="cartCount">0</span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero / Banner Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Belanja Mudah, Hemat & Cepat</h1>
+        <p>Produk berkualitas dengan harga terbaik. Gratis ongkir untuk semua!</p>
+        <a href="#product-section" class="hero-btn"><i class="fas fa-shopping-bag"></i> Belanja Sekarang</a>
+      </div>
+    </section>
+
+    <!-- Daftar Produk -->
+    <section class="product-section" id="product-section">
+      <div class="container">
+        <h2 class="section-title"><i class="fas fa-tag"></i> Produk Unggulan</h2>
+        <div class="product-grid" id="productGrid">
+          <!-- Produk akan di-render oleh JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Keranjang (sidebar) -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+      <div class="cart-header">
+        <h3><i class="fas fa-shopping-cart"></i> Keranjang</h3>
+        <button class="cart-close" id="cartClose"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <!-- Item keranjang akan dirender oleh JavaScript -->
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total</span>
+          <span id="cartTotalPrice">Rp 0</span>
+        </div>
+        <button class="checkout-btn" id="checkoutBtn"><i class="fas fa-credit-card"></i> Checkout</button>
+      </div>
+    </aside>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-col">
+          <h4><i class="fas fa-store"></i> WarungKita</h4>
+          <p>E-commerce modern untuk kebutuhan sehari-hari.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Informasi</h4>
+          <ul>
+            <li><a href="#">Tentang Kami</a></li>
+            <li><a href="#">Kebijakan Privasi</a></li>
+            <li><a href="#">Syarat & Ketentuan</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Layanan</h4>
+          <ul>
+            <li><a href="#">Pusat Bantuan</a></li>
+            <li><a href="#">Pengembalian</a></li>
+            <li><a href="#">Lacak Pesanan</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 WarungKita. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- JavaScript terpisah -->
+    <script src="script.js"></script>
+  </body>
+</html>
